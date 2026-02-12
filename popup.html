@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BNMIT Auto Login</title>
+  <style>
+    body {
+      font-family: Arial;
+      width: 250px;
+      padding: 10px;
+    }
+    input, select, button {
+      width: 100%;
+      margin-bottom: 8px;
+      padding: 5px;
+    }
+    button {
+      background-color: #ff6a00;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<h3>BNMIT Auto Login</h3>
+
+<input id="usn" placeholder="USN">
+
+<input id="day" placeholder="Day (01)">
+<input id="month" placeholder="Month (01)">
+<input id="year" placeholder="Year (2004)">
+
+<select id="verType">
+  <option value="Father Mobile">Father Mobile Last 4 Digits</option>
+  <option value="Mother Mobile">Mother Mobile Last 4 Digits</option>
+  <option value="ABC ID">ABC ID Last 4 Digits</option>
+</select>
+
+<input id="last4" placeholder="Last 4 Digits">
+
+<button id="save">Save</button>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
